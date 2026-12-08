@@ -107,3 +107,7 @@ var concurrentQueue = collection.ToConcurrentQueue();
 var concurrentStack = collection.ToConcurrentStack();
 var concurrentBag = collection.ToConcurrentBag();
 ```
+
+## License
+
+Distributed under the [Apache License, Version 2.0](LICENSE). Earlier versions retain their original licenses.
